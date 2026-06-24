@@ -33,9 +33,14 @@ yarn-error.*
 # local env files
 .env*.local
 
+# Google Play service account key
+google-play-key.json
+
 # typescript
 *.tsbuildinfo
 
 # generated native folders
 /ios
 /android
+
+.env.local

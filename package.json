@@ -1,7 +1,7 @@
 {
   "name": "epc-builder",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "expo-router/entry",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
@@ -9,10 +9,38 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "expo": "~55.0.5",
-    "expo-status-bar": "~55.0.4",
+    "@react-navigation/bottom-tabs": "^7.4.0",
+    "@react-navigation/native": "^7.1.8",
+    "@react-navigation/native-stack": "^7.3.16",
+    "@sentry/react-native": "^8.8.0",
+    "@supabase/supabase-js": "^2.104.0",
+    "@types/react": "~19.2.10",
+    "expo": "55",
+    "expo-blur": "~55.0.14",
+    "expo-clipboard": "~55.0.13",
+    "expo-constants": "~55.0.15",
+    "expo-dev-client": "~55.0.28",
+    "expo-file-system": "~55.0.17",
+    "expo-image-picker": "~55.0.19",
+    "expo-linear-gradient": "~55.0.14",
+    "expo-linking": "~55.0.14",
+    "expo-mail-composer": "~55.0.13",
+    "expo-mcp": "~0.2.1",
+    "expo-print": "~55.0.13",
+    "expo-router": "~55.0.13",
+    "expo-secure-store": "~55.0.13",
+    "expo-sharing": "~55.0.18",
+    "expo-status-bar": "~55.0.5",
     "react": "19.2.0",
-    "react-native": "0.83.2"
+    "react-dom": "19.2.0",
+    "react-native": "0.83.6",
+    "react-native-calendars": "^1.1314.0",
+    "react-native-safe-area-context": "~5.6.2",
+    "react-native-screens": "~4.23.0",
+    "react-native-svg": "15.15.3",
+    "react-native-web": "^0.21.0",
+    "react-native-webview": "13.16.0",
+    "typescript": "~5.9.2"
   },
   "private": true
 }
